@@ -1,0 +1,8 @@
+{
+    "airline_checkbox_template": "input[type='checkbox']:near(:text('{{airline}}'))",
+    "flight_card": ".flight-list-item, .flight-card, [class*='flight']",
+    "price_element": "text=/৳[\\d,]+/",
+    "strikethrough_price": "del",
+    "us_bangla_checkbox": "input[type='checkbox']:near(:text('US-Bangla'))",
+    "novoair_checkbox": "input[type='checkbox']:near(:text('Novoair'))"
+}
