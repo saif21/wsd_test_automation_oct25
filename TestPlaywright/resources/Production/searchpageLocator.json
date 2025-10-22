@@ -1,0 +1,16 @@
+{
+    "popup_allow_button": "button[role='button']:has-text('Allow')",
+    "flying_from_section": "#one-tab-pane >> text=/Flying From/",
+    "flying_to_section": "#one-tab-pane >> text=/Flying To/",
+    "flying_from_input": "#one-tab-pane input[placeholder='Leaving From']",
+    "flying_to_input": "#one-tab-pane input[placeholder='Arrival To']",
+    "cgp_option": "text=/CGP, Chattogram, Bangladesh/",
+    "dac_option": "text=/DAC, Dhaka, Bangladesh/",
+    "journey_date_input": "#one-tab-pane input[type='text']:not([placeholder*='From']):not([placeholder*='To'])",
+    "date_option_template": "#one-tab-pane div[role='option']:has-text('{{day}}'):not([aria-disabled='true'])",
+    "traveler_class_button": "#one-tab-pane button:has-text('Traveler, Class')",
+    "premium_economy_button": "#one-tab-pane button:has-text('Premium Economy')",
+    "adult_plus_button": "button:has-text('+'):first-of-type",
+    "done_button": "#one-tab-pane button:has-text('Done')",
+    "search_button": "#one-tab-pane button:has-text('Search')"
+}
